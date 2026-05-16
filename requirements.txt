@@ -1,0 +1,12 @@
+# Core ML & Data
+scikit-learn>=1.4
+pandas>=2.1
+numpy>=1.26
+scipy>=1.13
+
+# NLP
+sentence-transformers>=3.0
+
+# Dev / Testing
+pytest>=8.0
+ruff>=0.7
